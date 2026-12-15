@@ -1,6 +1,41 @@
-# BioTrace — Visão Geral do Projeto
+<div align="center">
 
-> Ciência, Tecnologia e Inovação em Saúde.
+# BioTrace
+
+### Visão Geral do Projeto
+
+Ciência, Tecnologia e Inovação em Saúde.
+
+<br>
+
+![Status](https://img.shields.io/badge/status-em%20planejamento-0F766E?style=flat-square)
+![Plataforma](https://img.shields.io/badge/plataforma-web-0F766E?style=flat-square)
+![Primeiro exame](https://img.shields.io/badge/primeiro%20exame-hemograma%20completo-0F766E?style=flat-square)
+
+<br>
+
+[Voltar ao README](../README.md)
+
+</div>
+
+> [!NOTE]
+> **Em planejamento e estruturação.** Ainda não existe uma versão funcional da aplicação. Mais detalhes na seção [Estado atual](#13-estado-atual).
+
+---
+
+## Índice
+
+| | Seção | | Seção |
+|---|---|---|---|
+| 1 | [Apresentação](#1-apresentação) | 8 | [Funcionalidades previstas](#8-funcionalidades-previstas) |
+| 2 | [O problema](#2-o-problema) | 9 | [Perfis e compartilhamento](#9-perfis-e-compartilhamento) |
+| 3 | [Propósito](#3-propósito) | 10 | [Privacidade e segurança](#10-privacidade-e-segurança) |
+| 4 | [Visão](#4-visão) | 11 | [Possibilidades de evolução](#11-possibilidades-de-evolução) |
+| 5 | [Objetivos](#5-objetivos) | 12 | [Organização e colaboração](#12-organização-e-colaboração) |
+| 6 | [Escopo inicial](#6-escopo-inicial) | 13 | [Estado atual](#13-estado-atual) |
+| 7 | [Funcionamento proposto](#7-funcionamento-proposto) | 14 | [Considerações finais](#14-considerações-finais) |
+
+---
 
 ## 1. Apresentação
 
@@ -24,13 +59,13 @@ O BioTrace surge para tornar esse processo mais simples, centralizado e acessív
 
 ## 3. Propósito
 
-Facilitar o acompanhamento da saúde por meio da centralização, organização e visualização de exames laboratoriais.
+> Facilitar o acompanhamento da saúde por meio da centralização, organização e visualização de exames laboratoriais.
 
 A proposta é oferecer uma aplicação na qual cada usuário possa reunir seus exames, consultar resultados anteriores e acompanhar mudanças ao longo do tempo, sem precisar procurar manualmente por documentos espalhados.
 
 ## 4. Visão
 
-Construir uma plataforma digital de referência para a organização e o acompanhamento de informações laboratoriais.
+> Construir uma plataforma digital de referência para a organização e o acompanhamento de informações laboratoriais.
 
 A visão de longo prazo contempla:
 
@@ -42,6 +77,8 @@ A visão de longo prazo contempla:
 - Expansão para recursos tecnológicos mais avançados conforme a maturidade da aplicação.
 
 O crescimento do BioTrace deverá acontecer progressivamente, priorizando a confiabilidade e a utilidade de cada funcionalidade.
+
+---
 
 ## 5. Objetivos
 
@@ -83,13 +120,25 @@ A possibilidade de desenvolver aplicativos móveis poderá ser avaliada futurame
 
 O BioTrace considera três grupos principais:
 
-- **Pacientes:** pessoas que desejam organizar e acompanhar seus próprios exames.
-- **Profissionais de saúde:** profissionais que poderão consultar informações compartilhadas mediante autorização.
-- **Instituições de saúde:** possíveis participantes de futuras colaborações e integrações.
+| Grupo | Descrição |
+|---|---|
+| **Pacientes** | Pessoas que desejam organizar e acompanhar seus próprios exames. |
+| **Profissionais de saúde** | Profissionais que poderão consultar informações compartilhadas mediante autorização. |
+| **Instituições de saúde** | Possíveis participantes de futuras colaborações e integrações. |
 
 ## 7. Funcionamento proposto
 
 O fluxo inicial de utilização deverá contemplar:
+
+```mermaid
+flowchart LR
+    A["Envio do<br/>exame em PDF"] --> B["Identificação:<br/>texto ou OCR"]
+    B --> C["Extração em<br/>campos estruturados"]
+    C --> D["Sinalização do que<br/>não foi reconhecido"]
+    D --> E["Conferência e<br/>correção"]
+    E --> F["Confirmação e<br/>armazenamento"]
+    F --> G["Histórico<br/>do perfil"]
+```
 
 1. O usuário envia um exame em PDF.
 2. A aplicação identifica se o documento possui texto selecionável ou se precisa de reconhecimento óptico de caracteres (OCR).
@@ -102,6 +151,8 @@ O fluxo inicial de utilização deverá contemplar:
 O documento original também deverá ser armazenado e associado aos dados estruturados.
 
 A partir desse processo, o usuário poderá consultar exames anteriores, comparar resultados e acompanhar mudanças ao longo do tempo.
+
+---
 
 ## 8. Funcionalidades previstas
 
@@ -160,8 +211,10 @@ Cada perfil deverá possuir um histórico independente.
 
 O compartilhamento com profissionais de saúde poderá ocorrer de duas formas:
 
-- Convite para um profissional acessar um perfil autorizado na plataforma.
-- Link temporário para consulta de exames selecionados, sem exigir uma conta profissional.
+| Forma | Descrição |
+|---|---|
+| **Convite** | Convite para um profissional acessar um perfil autorizado na plataforma. |
+| **Link temporário** | Link temporário para consulta de exames selecionados, sem exigir uma conta profissional. |
 
 Os compartilhamentos deverão ser restritos, temporários quando aplicável e revogáveis pelo responsável autorizado.
 
@@ -183,7 +236,10 @@ Os princípios previstos incluem:
 
 A privacidade deverá orientar as decisões sobre arquitetura, armazenamento, compartilhamento e utilização das informações.
 
-**Princípio fundamental:** a privacidade e a confiança dos usuários não devem ser sacrificadas em benefício de interesses comerciais.
+> [!IMPORTANT]
+> **Princípio fundamental:** a privacidade e a confiança dos usuários não devem ser sacrificadas em benefício de interesses comerciais.
+
+---
 
 ## 11. Possibilidades de evolução
 
@@ -245,4 +301,10 @@ Novas tecnologias e possibilidades poderão ser incorporadas conforme a aplicaç
 
 ---
 
-**BioTrace — Ciência, Tecnologia e Inovação em Saúde.**
+<div align="center">
+
+**BioTrace** · Ciência, Tecnologia e Inovação em Saúde.
+
+[Voltar ao README](../README.md)
+
+</div>
