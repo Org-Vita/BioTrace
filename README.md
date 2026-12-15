@@ -1,4 +1,4 @@
-\<div align="center">
+<div align="center">
 
 # BioTrace
 
@@ -6,11 +6,11 @@
 
 Uma maneira mais simples de organizar, acompanhar e compreender seus exames laboratoriais.
 
-\<br>
+<br>
 
 **Centralize. Organize. Acompanhe.**
 
-\</div>
+</div>
 
 ---
 
@@ -63,15 +63,15 @@ O documento original também será mantido associado aos resultados extraídos.
 
 ## Funcionalidades planejadas
 
-| Recurso                | Descrição                                                       |
-| ---------------------- | --------------------------------------------------------------- |
-| Importação de exames   | Envio de documentos laboratoriais em PDF.                       |
+| Recurso | Descrição |
+|---|---|
+| Importação de exames | Envio de documentos laboratoriais em PDF. |
 | Extração de resultados | Identificação e organização dos dados presentes nos documentos. |
-| Histórico              | Centralização de exames por perfil.                             |
-| Gráficos               | Visualização da evolução dos indicadores.                       |
-| Comparação             | Consulta de resultados entre diferentes coletas.                |
-| Diário de saúde        | Registro de sintomas, medicamentos e observações.               |
-| Compartilhamento       | Acesso autorizado a exames e históricos selecionados.           |
+| Histórico | Centralização de exames por perfil. |
+| Gráficos | Visualização da evolução dos indicadores. |
+| Comparação | Consulta de resultados entre diferentes coletas. |
+| Diário de saúde | Registro de sintomas, medicamentos e observações. |
+| Compartilhamento | Acesso autorizado a exames e históricos selecionados. |
 
 > As funcionalidades apresentadas representam o escopo planejado. A implementação ocorrerá progressivamente.
 
@@ -96,10 +96,10 @@ Entre os princípios previstos estão:
 
 O BioTrace será desenvolvido em etapas, priorizando a construção de uma aplicação útil e confiável.
 
-| Horizonte   | Direção                                                                                                                    |
-| ----------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Curto prazo | Construção da aplicação, importação de exames e organização do histórico.                                                  |
-| Médio prazo | Expansão dos tipos de exames e aprimoramento do acompanhamento.                                                            |
+| Horizonte | Direção |
+|---|---|
+| Curto prazo | Construção da aplicação, importação de exames e organização do histórico. |
+| Médio prazo | Expansão dos tipos de exames e aprimoramento do acompanhamento. |
 | Longo prazo | Exploração de recursos avançados de análise de dados e inteligência artificial, além de possíveis iniciativas de pesquisa. |
 
 Novas tecnologias serão consideradas conforme a maturidade e as necessidades da aplicação.
@@ -108,11 +108,32 @@ Novas tecnologias serão consideradas conforme a maturidade e as necessidades da
 
 O BioTrace é idealizado e desenvolvido por seus dois coidealizadores:
 
-\<div align="center">
+<div align="left">
 
-\<table>   \<tr>     \<td align="center" width="50%">       \<a href="[https://github.com/MuriStack](https://github.com/MuriStack)">         \<img src="[https://github.com/MuriStack.png?size=240](https://github.com/MuriStack.png?size=240)" width="120" alt="Foto de perfil de Murilo no GitHub">         \<br>         \<strong>Murilo Belizário\</strong>       \</a>       \<br>       Coidealizador     \</td>     \<td align="center" width="50%">       \<a href="[https://github.com/CaioStack](https://github.com/CaioStack)">         \<img src="[https://github.com/CaioStack.png?size=240](https://github.com/CaioStack.png?size=240)" width="120" alt="Foto de perfil de Caio no GitHub">         \<br>         \<strong>Caio\</strong>       \</a>       \<br>       Coidealizador     \</td>   \</tr> \</table>
+<table>
+  <tr>
+    <td align="left" width="50%">
+      <a href="https://github.com/MuriStack">
+        <img src="https://github.com/MuriStack.png?size=240" width="120" alt="Foto de perfil de Murilo no GitHub">
+        <br>
+        <strong>Murilo Belizário</strong>
+      </a>
+      <br>
+      Coidealizador
+    </td>
+    <td align="left" width="50%">
+      <a href="https://github.com/CaioStack">
+        <img src="https://github.com/CaioStack.png?size=240" width="120" alt="Foto de perfil de Caio no GitHub">
+        <br>
+        <strong>Caio</strong>
+      </a>
+      <br>
+      Coidealizador
+    </td>
+  </tr>
+</table>
 
-\</div>
+</div>
 
 ## Estado do projeto
 
@@ -130,7 +151,7 @@ A documentação complementar do projeto está organizada na pasta [`docs/`](doc
 
 ---
 
-\<div align="center">
+<div align="center">
 
 **BioTrace**
 
@@ -138,4 +159,4 @@ Ciência, Tecnologia e Inovação em Saúde.
 
 *Organizando informações para acompanhar a evolução da saúde.*
 
-\</div>
+</div>
