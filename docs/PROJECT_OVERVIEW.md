@@ -4,7 +4,7 @@
 
 ### Visão Geral do Projeto
 
-Ciência, Tecnologia e Inovação em Saúde.
+Visão, inovação, tecnologia e avanço.
 
 <br>
 
@@ -303,7 +303,7 @@ Novas tecnologias e possibilidades poderão ser incorporadas conforme a aplicaç
 
 <div align="center">
 
-**BioTrace** · Ciência, Tecnologia e Inovação em Saúde.
+**BioTrace** · Visão, inovação, tecnologia e avanço.
 
 [Voltar ao README](../README.md)
 

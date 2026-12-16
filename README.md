@@ -2,7 +2,7 @@
 
 # BioTrace
 
-### Ciência, Tecnologia e Inovação em Saúde
+### Visão, inovação, tecnologia e avanço
 
 Uma maneira mais simples de organizar, acompanhar e compreender seus exames laboratoriais.
 
@@ -130,7 +130,7 @@ Novas tecnologias serão consideradas conforme a maturidade e as necessidades da
 
 ## Equipe
 
-O BioTrace é idealizado e desenvolvido por seus dois coidealizadores.
+O BioTrace é idealizado por seus dois coidealizadores.
 
 <div align="center">
 
