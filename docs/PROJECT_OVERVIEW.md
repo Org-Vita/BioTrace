@@ -8,9 +8,9 @@ Visão, inovação, tecnologia e avanço.
 
 <br>
 
-![Status](https://img.shields.io/badge/status-em%20planejamento-0F766E?style=flat-square)
-![Plataforma](https://img.shields.io/badge/plataforma-web-0F766E?style=flat-square)
-![Primeiro exame](https://img.shields.io/badge/primeiro%20exame-hemograma%20completo-0F766E?style=flat-square)
+![Status](https://img.shields.io/badge/status-em%20planejamento-5482B4?style=flat-square)
+![Plataforma](https://img.shields.io/badge/plataforma-web-5482B4?style=flat-square)
+![Primeiro exame](https://img.shields.io/badge/primeiro%20exame-hemograma%20completo-5482B4?style=flat-square)
 
 <br>
 
