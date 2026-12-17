@@ -26,9 +26,6 @@ Uma maneira mais simples de organizar, acompanhar e compreender seus exames labo
 
 </div>
 
-> [!NOTE]
-> **Em planejamento e estruturação.** As definições de propósito, escopo, funcionalidades e requisitos estão sendo organizadas para orientar o desenvolvimento. Ainda não existe uma versão funcional disponível.
-
 ---
 
 ## Sobre o projeto
@@ -73,7 +70,6 @@ Uma aplicação web construída em torno de seis ideias:
 | **Diário de saúde** | Registro de sintomas, medicamentos e observações. |
 | **Compartilhamento** | Acesso autorizado a exames e históricos selecionados. |
 
-> As funcionalidades apresentadas representam o escopo planejado. A implementação ocorrerá progressivamente.
 
 ---
 
@@ -109,8 +105,6 @@ Entre os princípios previstos:
 - Controles de exportação e exclusão de informações.
 - Proteção dos documentos originais e dos resultados armazenados.
 
-> [!IMPORTANT]
-> **A confiança dos usuários e a proteção de suas informações não são negociáveis.**
 
 ---
 
