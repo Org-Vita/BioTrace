@@ -10,9 +10,17 @@ Uma maneira mais simples de organizar, acompanhar e compreender seus exames labo
 
 <br>
 
-![Status](https://img.shields.io/badge/status-em%20planejamento-5482B4?style=flat-square)
-![Plataforma](https://img.shields.io/badge/plataforma-web-7BA6D8?style=flat-square)
-![Primeiro exame](https://img.shields.io/badge/primeiro%20exame-hemograma%20completo-3E648F?style=flat-square)
+<p>
+  <a href="#-sobre-o-projeto">
+    <img src="https://img.shields.io/badge/Projeto-BioTrace-5482B4" alt="Projeto BioTrace">
+  </a>
+  <a href="#-escopo-inicial">
+    <img src="https://img.shields.io/badge/Plataforma-Web-5482B4" alt="Plataforma web">
+  </a>
+  <a href="#-escopo-inicial">
+    <img src="https://img.shields.io/badge/Primeiro%20exame-Hemograma%20completo-5482B4" alt="Primeiro exame: hemograma completo">
+  </a>
+</p>
 
 <br>
 
