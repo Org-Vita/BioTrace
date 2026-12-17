@@ -1,6 +1,6 @@
 <div align="center">
 
-# BioTrace
+# 🧬 BioTrace
 
 ### Visão, inovação, tecnologia e avanço
 
@@ -11,30 +11,30 @@ Uma maneira mais simples de organizar, acompanhar e compreender seus exames labo
 <br>
 
 ![Status](https://img.shields.io/badge/status-em%20planejamento-5482B4?style=flat-square)
-![Plataforma](https://img.shields.io/badge/plataforma-web-5482B4?style=flat-square)
-![Primeiro exame](https://img.shields.io/badge/primeiro%20exame-hemograma%20completo-5482B4?style=flat-square)
+![Plataforma](https://img.shields.io/badge/plataforma-web-7BA6D8?style=flat-square)
+![Primeiro exame](https://img.shields.io/badge/primeiro%20exame-hemograma%20completo-3E648F?style=flat-square)
 
 <br>
 
-[Sobre](#sobre-o-projeto) ·
-[Funcionalidades](#funcionalidades-planejadas) ·
-[Escopo inicial](#escopo-inicial) ·
-[Privacidade](#privacidade-e-segurança) ·
-[Evolução](#evolução-do-projeto) ·
-[Equipe](#equipe) ·
-[Documentação](#documentação)
+[🧭 Sobre](#-sobre-o-projeto) ·
+[🧩 Funcionalidades](#-funcionalidades-planejadas) ·
+[🩸 Escopo inicial](#-escopo-inicial) ·
+[🔐 Privacidade](#-privacidade-e-segurança) ·
+[🚀 Evolução](#-evolução-do-projeto) ·
+[👥 Equipe](#-equipe) ·
+[📚 Documentação](#-documentação)
 
 </div>
 
 ---
 
-## Sobre o projeto
+## 🧭 Sobre o projeto
 
 O **BioTrace** é uma iniciativa independente de tecnologia em saúde que propõe uma plataforma digital para centralizar exames laboratoriais, organizar resultados e acompanhar sua evolução ao longo do tempo.
 
 A proposta nasce de um problema cotidiano: exames realizados em diferentes períodos e laboratórios acabam distribuídos entre documentos, dispositivos e plataformas, dificultando a consulta ao histórico e a comparação dos resultados. O BioTrace busca tornar esse processo mais simples, reunindo as informações em um único ambiente e permitindo que cada pessoa acompanhe seu histórico com mais praticidade.
 
-### O problema
+### 🔎 O problema
 
 Acompanhar resultados laboratoriais pode ser uma tarefa fragmentada:
 
@@ -43,7 +43,7 @@ Acompanhar resultados laboratoriais pode ser uma tarefa fragmentada:
 - Comparar indicadores entre diferentes coletas pode ser trabalhoso.
 - Informações laboratoriais nem sempre são apresentadas de maneira integrada.
 
-### A proposta
+### 💡 A proposta
 
 Uma aplicação web construída em torno de seis ideias:
 
@@ -58,7 +58,7 @@ Uma aplicação web construída em torno de seis ideias:
 
 ---
 
-## Funcionalidades planejadas
+## 🧩 Funcionalidades planejadas
 
 | Recurso | Descrição |
 |---|---|
@@ -70,14 +70,13 @@ Uma aplicação web construída em torno de seis ideias:
 | **Diário de saúde** | Registro de sintomas, medicamentos e observações. |
 | **Compartilhamento** | Acesso autorizado a exames e históricos selecionados. |
 
-
 ---
 
-## Escopo inicial
+## 🩸 Escopo inicial
 
 O desenvolvimento começará pelos exames de sangue, tendo o **hemograma completo** como primeiro tipo de exame contemplado. A primeira versão será uma aplicação web, acessível por navegadores em computadores e dispositivos móveis.
 
-### Fluxo de utilização previsto
+### 🔄 Fluxo de utilização previsto
 
 ```mermaid
 flowchart LR
@@ -92,7 +91,7 @@ O documento original também será mantido associado aos resultados extraídos.
 
 ---
 
-## Privacidade e segurança
+## 🔐 Privacidade e segurança
 
 A proteção das informações é um princípio fundamental do BioTrace. Como a plataforma trabalha com dados pessoais sensíveis, privacidade e segurança devem orientar sua arquitetura e seu desenvolvimento desde o início.
 
@@ -105,10 +104,9 @@ Entre os princípios previstos:
 - Controles de exportação e exclusão de informações.
 - Proteção dos documentos originais e dos resultados armazenados.
 
-
 ---
 
-## Evolução do projeto
+## 🚀 Evolução do projeto
 
 O BioTrace será desenvolvido em etapas, priorizando a construção de uma aplicação útil e confiável.
 
@@ -122,7 +120,7 @@ Novas tecnologias serão consideradas conforme a maturidade e as necessidades da
 
 ---
 
-## Equipe
+## 👥 Equipe
 
 O BioTrace é idealizado por seus dois coidealizadores.
 
@@ -151,7 +149,7 @@ O BioTrace é idealizado por seus dois coidealizadores.
 
 ---
 
-## Documentação
+## 📚 Documentação
 
 A documentação complementar está organizada na pasta [`docs/`](docs/):
 
@@ -161,6 +159,6 @@ A documentação complementar está organizada na pasta [`docs/`](docs/):
 
 <div align="center">
 
-**BioTrace** · Organizando informações para acompanhar a evolução da saúde.
+**🧬 BioTrace** · Organizando informações para acompanhar a evolução da saúde.
 
 </div>
