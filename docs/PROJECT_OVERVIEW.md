@@ -8,18 +8,23 @@ Visão, inovação, tecnologia e avanço.
 
 <br>
 
-![Status](https://img.shields.io/badge/status-em%20planejamento-5482B4?style=flat-square)
-![Plataforma](https://img.shields.io/badge/plataforma-web-7BA6D8?style=flat-square)
-![Primeiro exame](https://img.shields.io/badge/primeiro%20exame-hemograma%20completo-3E648F?style=flat-square)
+<p>
+  <a href="#13-estado-atual">
+    <img src="https://img.shields.io/badge/Status-Em%20planejamento-5482B4" alt="Status: em planejamento">
+  </a>
+  <a href="#6-escopo-inicial">
+    <img src="https://img.shields.io/badge/Plataforma-Web-5482B4" alt="Plataforma web">
+  </a>
+  <a href="#61-primeiro-domínio-exames-de-sangue">
+    <img src="https://img.shields.io/badge/Primeiro%20exame-Hemograma%20completo-5482B4" alt="Primeiro exame: hemograma completo">
+  </a>
+</p>
 
 <br>
 
 [🏠 Voltar ao README](../README.md)
 
 </div>
-
-> [!NOTE]
-> **Em planejamento e estruturação.** Ainda não existe uma versão funcional da aplicação. Mais detalhes na seção [Estado atual](#13-estado-atual).
 
 ---
 
@@ -235,9 +240,6 @@ Os princípios previstos incluem:
 - Proteção dos documentos originais e dos dados estruturados.
 
 A privacidade deverá orientar as decisões sobre arquitetura, armazenamento, compartilhamento e utilização das informações.
-
-> [!IMPORTANT]
-> **Princípio fundamental:** a privacidade e a confiança dos usuários não devem ser sacrificadas em benefício de interesses comerciais.
 
 ---
 
