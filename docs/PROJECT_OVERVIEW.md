@@ -1,20 +1,20 @@
 <div align="center">
 
-# BioTrace
+# 🧬 BioTrace
 
-### Visão Geral do Projeto
+### 🗺️ Visão Geral do Projeto
 
 Visão, inovação, tecnologia e avanço.
 
 <br>
 
 ![Status](https://img.shields.io/badge/status-em%20planejamento-5482B4?style=flat-square)
-![Plataforma](https://img.shields.io/badge/plataforma-web-5482B4?style=flat-square)
-![Primeiro exame](https://img.shields.io/badge/primeiro%20exame-hemograma%20completo-5482B4?style=flat-square)
+![Plataforma](https://img.shields.io/badge/plataforma-web-7BA6D8?style=flat-square)
+![Primeiro exame](https://img.shields.io/badge/primeiro%20exame-hemograma%20completo-3E648F?style=flat-square)
 
 <br>
 
-[Voltar ao README](../README.md)
+[🏠 Voltar ao README](../README.md)
 
 </div>
 
@@ -23,21 +23,21 @@ Visão, inovação, tecnologia e avanço.
 
 ---
 
-## Índice
+## 📑 Índice
 
 | | Seção | | Seção |
 |---|---|---|---|
-| 1 | [Apresentação](#1-apresentação) | 8 | [Funcionalidades previstas](#8-funcionalidades-previstas) |
-| 2 | [O problema](#2-o-problema) | 9 | [Perfis e compartilhamento](#9-perfis-e-compartilhamento) |
-| 3 | [Propósito](#3-propósito) | 10 | [Privacidade e segurança](#10-privacidade-e-segurança) |
-| 4 | [Visão](#4-visão) | 11 | [Possibilidades de evolução](#11-possibilidades-de-evolução) |
-| 5 | [Objetivos](#5-objetivos) | 12 | [Organização e colaboração](#12-organização-e-colaboração) |
-| 6 | [Escopo inicial](#6-escopo-inicial) | 13 | [Estado atual](#13-estado-atual) |
-| 7 | [Funcionamento proposto](#7-funcionamento-proposto) | 14 | [Considerações finais](#14-considerações-finais) |
+| 1 | [🧭 Apresentação](#1-apresentação) | 8 | [🧩 Funcionalidades previstas](#8-funcionalidades-previstas) |
+| 2 | [🔎 O problema](#2-o-problema) | 9 | [👤 Perfis e compartilhamento](#9-perfis-e-compartilhamento) |
+| 3 | [🎯 Propósito](#3-propósito) | 10 | [🔐 Privacidade e segurança](#10-privacidade-e-segurança) |
+| 4 | [🔭 Visão](#4-visão) | 11 | [🚀 Possibilidades de evolução](#11-possibilidades-de-evolução) |
+| 5 | [📌 Objetivos](#5-objetivos) | 12 | [🤝 Organização e colaboração](#12-organização-e-colaboração) |
+| 6 | [🩸 Escopo inicial](#6-escopo-inicial) | 13 | [📍 Estado atual](#13-estado-atual) |
+| 7 | [🔄 Funcionamento proposto](#7-funcionamento-proposto) | 14 | [📝 Considerações finais](#14-considerações-finais) |
 
 ---
 
-## 1. Apresentação
+## 1. 🧭 Apresentação
 
 O **BioTrace** é uma iniciativa independente de tecnologia em saúde que busca simplificar a organização, o acompanhamento e a compreensão de informações relacionadas à saúde.
 
@@ -47,7 +47,7 @@ Seu objetivo inicial é resolver um problema prático: a dificuldade de reunir e
 
 Com o amadurecimento da aplicação, novas possibilidades tecnológicas poderão ser exploradas, incluindo recursos avançados de análise de dados e inteligência artificial.
 
-## 2. O problema
+## 2. 🔎 O problema
 
 Exames laboratoriais são frequentemente disponibilizados em documentos separados, armazenados em diferentes dispositivos ou plataformas e distribuídos entre diferentes laboratórios.
 
@@ -57,13 +57,13 @@ Além disso, acompanhar a evolução de determinados resultados exige consultar 
 
 O BioTrace surge para tornar esse processo mais simples, centralizado e acessível.
 
-## 3. Propósito
+## 3. 🎯 Propósito
 
 > Facilitar o acompanhamento da saúde por meio da centralização, organização e visualização de exames laboratoriais.
 
 A proposta é oferecer uma aplicação na qual cada usuário possa reunir seus exames, consultar resultados anteriores e acompanhar mudanças ao longo do tempo, sem precisar procurar manualmente por documentos espalhados.
 
-## 4. Visão
+## 4. 🔭 Visão
 
 > Construir uma plataforma digital de referência para a organização e o acompanhamento de informações laboratoriais.
 
@@ -80,13 +80,13 @@ O crescimento do BioTrace deverá acontecer progressivamente, priorizando a conf
 
 ---
 
-## 5. Objetivos
+## 5. 📌 Objetivos
 
-### 5.1. Objetivo geral
+### 🎯 5.1. Objetivo geral
 
 Desenvolver uma aplicação web que permita organizar, centralizar e acompanhar exames laboratoriais, facilitando o acesso ao histórico e a visualização da evolução dos resultados.
 
-### 5.2. Objetivos específicos
+### 🧩 5.2. Objetivos específicos
 
 - Permitir a importação de exames laboratoriais em PDF.
 - Extrair e padronizar informações presentes nos documentos.
@@ -98,11 +98,11 @@ Desenvolver uma aplicação web que permita organizar, centralizar e acompanhar 
 - Oferecer explicações acessíveis sobre informações laboratoriais, respeitando os limites da aplicação.
 - Garantir privacidade, segurança e controle de acesso às informações.
 
-## 6. Escopo inicial
+## 6. 🩸 Escopo inicial
 
 O desenvolvimento começará com um escopo delimitado, permitindo construir e validar as funcionalidades fundamentais antes de ampliar a aplicação.
 
-### 6.1. Primeiro domínio: exames de sangue
+### 🧪 6.1. Primeiro domínio: exames de sangue
 
 A primeira etapa será dedicada aos exames de sangue, começando pelo **hemograma completo**.
 
@@ -110,13 +110,13 @@ Essa escolha permite concentrar os esforços em um conjunto definido de indicado
 
 A inclusão de outros exames será realizada gradualmente, conforme a evolução do projeto.
 
-### 6.2. Plataforma
+### 💻 6.2. Plataforma
 
 A primeira versão funcional será uma aplicação web, acessível por navegadores em computadores e dispositivos móveis.
 
 A possibilidade de desenvolver aplicativos móveis poderá ser avaliada futuramente.
 
-### 6.3. Público
+### 👥 6.3. Público
 
 O BioTrace considera três grupos principais:
 
@@ -126,7 +126,7 @@ O BioTrace considera três grupos principais:
 | **Profissionais de saúde** | Profissionais que poderão consultar informações compartilhadas mediante autorização. |
 | **Instituições de saúde** | Possíveis participantes de futuras colaborações e integrações. |
 
-## 7. Funcionamento proposto
+## 7. 🔄 Funcionamento proposto
 
 O fluxo inicial de utilização deverá contemplar:
 
@@ -154,11 +154,11 @@ A partir desse processo, o usuário poderá consultar exames anteriores, compara
 
 ---
 
-## 8. Funcionalidades previstas
+## 8. 🧩 Funcionalidades previstas
 
 As funcionalidades serão implementadas progressivamente, começando pelas necessidades essenciais da aplicação.
 
-### 8.1. Organização de exames
+### 📂 8.1. Organização de exames
 
 - Importação de exames em PDF.
 - Extração e padronização de resultados.
@@ -166,21 +166,21 @@ As funcionalidades serão implementadas progressivamente, começando pelas neces
 - Histórico de exames por perfil.
 - Armazenamento dos documentos originais.
 
-### 8.2. Acompanhamento longitudinal
+### 📈 8.2. Acompanhamento longitudinal
 
 - Gráficos individuais para indicadores laboratoriais.
 - Comparação entre diferentes coletas.
 - Visualização de mudanças ao longo do tempo.
 - Consulta aos intervalos de referência correspondentes.
 
-### 8.3. Diário de saúde
+### 📝 8.3. Diário de saúde
 
 - Registro de sintomas.
 - Registro de medicamentos.
 - Observações pessoais.
 - Acontecimentos relevantes para contextualização do histórico.
 
-### 8.4. Explicação de informações laboratoriais
+### 💡 8.4. Explicação de informações laboratoriais
 
 A aplicação poderá oferecer recursos educativos para facilitar a compreensão dos exames, incluindo:
 
@@ -191,7 +191,7 @@ A aplicação poderá oferecer recursos educativos para facilitar a compreensão
 
 Esses recursos deverão respeitar os limites da aplicação e não substituir avaliações médicas.
 
-### 8.5. Recursos futuros
+### 🤖 8.5. Recursos futuros
 
 Com o amadurecimento da plataforma, poderão ser avaliados:
 
@@ -203,7 +203,7 @@ Com o amadurecimento da plataforma, poderão ser avaliados:
 
 Essas possibilidades não fazem parte das funcionalidades essenciais da primeira versão.
 
-## 9. Perfis e compartilhamento
+## 9. 👤 Perfis e compartilhamento
 
 Uma conta poderá gerenciar múltiplos perfis, permitindo organizar tanto o próprio histórico quanto o de familiares ou outras pessoas, desde que exista autorização adequada.
 
@@ -220,7 +220,7 @@ Os compartilhamentos deverão ser restritos, temporários quando aplicável e re
 
 Perfis de menores deverão observar as exigências legais de representação, autorização e proteção aplicáveis.
 
-## 10. Privacidade e segurança
+## 10. 🔐 Privacidade e segurança
 
 Informações de saúde são dados pessoais sensíveis. Por isso, a proteção dessas informações será um requisito fundamental desde a concepção do BioTrace.
 
@@ -241,11 +241,11 @@ A privacidade deverá orientar as decisões sobre arquitetura, armazenamento, co
 
 ---
 
-## 11. Possibilidades de evolução
+## 11. 🚀 Possibilidades de evolução
 
 O BioTrace será desenvolvido em etapas, priorizando primeiro a construção de uma aplicação útil, funcional e confiável.
 
-### Curto prazo — Construção da aplicação
+### 🏗️ Curto prazo — Construção da aplicação
 
 - Estruturar o projeto.
 - Definir a arquitetura inicial.
@@ -254,7 +254,7 @@ O BioTrace será desenvolvido em etapas, priorizando primeiro a construção de 
 - Construir o histórico de exames.
 - Desenvolver a visualização e comparação de resultados.
 
-### Médio prazo — Expansão da plataforma
+### 🌱 Médio prazo — Expansão da plataforma
 
 - Aprimorar a experiência de utilização.
 - Incorporar outros tipos de exames.
@@ -263,7 +263,7 @@ O BioTrace será desenvolvido em etapas, priorizando primeiro a construção de 
 - Avaliar recursos educativos e explicativos.
 - Melhorar a integração entre as informações do histórico.
 
-### Longo prazo — Novas possibilidades tecnológicas
+### 🔬 Longo prazo — Novas possibilidades tecnológicas
 
 - Explorar aplicações mais avançadas de inteligência artificial.
 - Investigar métodos de análise de dados de saúde.
@@ -273,7 +273,7 @@ O BioTrace será desenvolvido em etapas, priorizando primeiro a construção de 
 
 As etapas são direcionais e poderão ser modificadas conforme as necessidades identificadas e a maturidade do projeto.
 
-## 12. Organização e colaboração
+## 12. 🤝 Organização e colaboração
 
 O BioTrace é idealizado por Murilo e Caio, que compartilham as decisões estratégicas e organizam as responsabilidades de desenvolvimento.
 
@@ -281,7 +281,7 @@ A iniciativa poderá receber contribuições de estudantes, desenvolvedores, pes
 
 Possíveis colaborações institucionais serão avaliadas e formalizadas adequadamente, respeitando os objetivos e as condições de cada participante.
 
-## 13. Estado atual
+## 13. 📍 Estado atual
 
 O BioTrace encontra-se em fase de planejamento e estruturação.
 
@@ -291,7 +291,7 @@ Ainda não existe uma versão funcional da aplicação.
 
 As tecnologias, a arquitetura e os métodos de implementação serão definidos durante as próximas etapas do projeto.
 
-## 14. Considerações finais
+## 14. 📝 Considerações finais
 
 O BioTrace nasce com um objetivo concreto: tornar mais simples a organização e o acompanhamento de exames laboratoriais.
 
@@ -303,8 +303,8 @@ Novas tecnologias e possibilidades poderão ser incorporadas conforme a aplicaç
 
 <div align="center">
 
-**BioTrace** · Visão, inovação, tecnologia e avanço.
+**🧬 BioTrace** · Visão, inovação, tecnologia e avanço.
 
-[Voltar ao README](../README.md)
+[🏠 Voltar ao README](../README.md)
 
 </div>
