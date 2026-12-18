@@ -1,0 +1,48 @@
+# Documentação do BioTrace
+
+Esta pasta reúne a documentação técnica e de planejamento do BioTrace. Seu objetivo é centralizar informações que ajudam a compreender o projeto, registrar decisões de Engenharia de Software e orientar seu desenvolvimento.
+
+Os documentos daqui complementam o código-fonte: descrevem o contexto do sistema, os requisitos levantados, o planejamento e os modelos que serão elaborados ao longo do projeto.
+
+## Organização
+
+```text
+docs/
+├── README.md
+├── PROJECT_OVERVIEW.md
+├── diagrams/
+│   └── 00_PROJECT_ROADMAP.md
+└── requirements/
+    └── Biotrace_Engenharia_de_Software.md
+```
+
+## Arquivos e diretórios
+
+### `PROJECT_OVERVIEW.md`
+
+Apresenta uma visão geral do BioTrace, reunindo informações sobre a proposta, os objetivos, o escopo, as funcionalidades planejadas e outros aspectos importantes para compreender o produto.
+
+### `diagrams/`
+
+Diretório destinado aos diagramas e modelos visuais utilizados para representar o projeto e seus processos.
+
+- **`00_PROJECT_ROADMAP.md`** — apresenta o roadmap do BioTrace, organizando as etapas previstas de desenvolvimento, suas atividades, entregáveis, dependências e critérios de avanço. O diagrama é escrito em Mermaid e pode ser visualizado diretamente no GitHub.
+
+Novos diagramas de Engenharia de Software poderão ser adicionados aqui, como casos de uso, atividades, sequência, classes e componentes.
+
+### `requirements/`
+
+Diretório destinado aos documentos de levantamento, análise e especificação dos requisitos do BioTrace.
+
+- **`Biotrace_Engenharia_de_Software.md`** — registra as respostas do questionário inicial, as decisões já estabelecidas, os pontos que ainda precisam ser esclarecidos e as recomendações de Engenharia de Software. É a base para a elaboração da especificação formal de requisitos (SRS), mas ainda não representa um SRS final.
+
+## Orientações de manutenção
+
+- Mantenha os documentos organizados conforme seu assunto e finalidade.
+- Ao registrar uma decisão, diferencie o que foi confirmado, o que é uma hipótese e o que ainda está em aberto.
+- Atualize a documentação quando decisões relevantes do projeto forem alteradas.
+- Não descreva funcionalidades planejadas como se já estivessem implementadas.
+- Prefira nomes de arquivos claros e consistentes.
+- Quando um documento crescer ou tratar de um assunto próprio, avalie se ele deve ser separado em um arquivo específico.
+
+A documentação é construída e revisada em conjunto pelos colaboradores do BioTrace e deve acompanhar a evolução real do projeto.
