@@ -11,6 +11,7 @@ Os documentos daqui complementam o código-fonte: descrevem o contexto do sistem
 [🧬 Visão geral](#project-overview) ·
 [📊 Diagramas](#diagrams) ·
 [📋 Requisitos](#requirements) ·
+[🧬 Pesquisa](#pesquisa) ·
 [🛠️ Manutenção](#orientacoes-de-manutencao)
 
 ---
@@ -57,7 +58,7 @@ Diretório destinado aos documentos de levantamento, análise e especificação 
 
 - **`Biotrace_Engenharia_de_Software.md`** — registra as respostas do questionário inicial, as decisões já estabelecidas, os pontos que ainda precisam ser esclarecidos e as recomendações de Engenharia de Software. É a base para a elaboração da especificação formal de requisitos (SRS), mas ainda não representa um SRS final.
 
-<a id="orientacoes-de-manutencao"></a>
+<a id="pesquisa"></a>\n\n### 🧬 `research/`\n\nDiretório destinado aos materiais de estudo e pesquisa científica que fundamentam o BioTrace.\n\n- **`HEMOGRAMA_COMPLETO.md`** — material de estudo sobre sangue, hematopoiese, componentes do hemograma, unidades, intervalos de referência, limitações laboratoriais e aplicação dos dados na plataforma.\n\n<a id="orientacoes-de-manutencao"></a>
 
 ## 🛠️ Orientações de manutenção
 
