@@ -9,8 +9,8 @@ Este roadmap apresenta a visão macro do desenvolvimento do BioTrace. Ele não s
 
 ## 📑 Índice
 
-1. [👁️ Visão geral](#️-visão-geral)
-2. [🧱 Etapas e entregáveis](#-etapas-e-entregáveis)
+1. [👁️ Visão geral](#visao-geral)
+2. [🧱 Etapas e entregáveis](#etapas-e-entregaveis)
    - [Etapa 0 — Levantamento e especificação](#etapa-0--levantamento-e-especificação)
    - [Etapa 1 — Modelagem e arquitetura](#etapa-1--modelagem-e-arquitetura)
    - [Etapa 2 — Fundação técnica](#etapa-2--fundação-técnica)
@@ -19,9 +19,9 @@ Este roadmap apresenta a visão macro do desenvolvimento do BioTrace. Ele não s
    - [Etapa 5 — Histórico e visualização](#etapa-5--histórico-e-visualização)
    - [Etapa 6 — Validação e aprimoramento](#etapa-6--validação-e-aprimoramento)
    - [Etapa 7 — Expansão gradual](#etapa-7--expansão-gradual)
-3. [🔗 Dependências e decisões importantes](#-dependências-e-decisões-importantes)
-4. [🧩 Relação com os demais diagramas](#-relação-com-os-demais-diagramas)
-5. [🧭 Princípios para acompanhar o roadmap](#-princípios-para-acompanhar-o-roadmap)
+3. [🔗 Dependências e decisões importantes](#dependencias-e-decisoes)
+4. [🧩 Relação com os demais diagramas](#relacao-com-diagramas)
+5. [🧭 Princípios para acompanhar o roadmap](#principios-roadmap)
 
 ---
 
