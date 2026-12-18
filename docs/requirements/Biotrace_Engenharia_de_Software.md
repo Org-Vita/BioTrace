@@ -1,10 +1,36 @@
-# BioTrace — Engenharia de Software
+# 🧠 BioTrace — Engenharia de Software
 
-## Registro do levantamento inicial de requisitos
+## 📋 Registro do levantamento inicial de requisitos
 
 **Status:** questionário respondido; decisões iniciais registradas e ainda sujeitas a refinamento. Este documento é a referência de continuidade do levantamento, não um SRS final.
 
-## 1. Contexto do projeto
+## 📑 Índice
+
+1. [🧬 Contexto do projeto](#-contexto-do-projeto)
+2. [📝 Respostas do questionário](#-respostas-do-questionário)
+   - [2.1 Usuários e contas](#21-usuários-e-contas)
+   - [2.2 Gerenciamento de exames](#22-gerenciamento-de-exames)
+   - [2.3 Extração e processamento](#23-extração-e-processamento)
+   - [2.4 Histórico e visualização](#24-histórico-e-visualização)
+   - [2.5 Inteligência e análise de dados](#25-inteligência-e-análise-de-dados)
+   - [2.6 Segurança e privacidade](#26-segurança-e-privacidade)
+   - [2.7 Notificações e experiência](#27-notificações-e-experiência)
+   - [2.8 Desenvolvimento e escopo](#28-desenvolvimento-e-escopo)
+3. [✅ Síntese das decisões](#-síntese-das-decisões)
+4. [❓ Pontos que precisam de esclarecimento](#-pontos-que-precisam-de-esclarecimento)
+   - [4.1 Contas, perfis e compartilhamento](#41-contas-perfis-e-compartilhamento)
+   - [4.2 Arquivos e armazenamento](#42-arquivos-e-armazenamento)
+   - [4.3 Extração e conferência](#43-extração-e-conferência)
+   - [4.4 Resultados e referências](#44-resultados-e-referências)
+   - [4.5 Privacidade, pesquisa e segurança](#45-privacidade-pesquisa-e-segurança)
+   - [4.6 Escopo da primeira versão](#46-escopo-da-primeira-versão)
+5. [⚠️ Alertas de engenharia e recomendações](#️-alertas-de-engenharia-e-recomendações)
+6. [🚀 Próximos passos de Engenharia de Software](#-próximos-passos-de-engenharia-de-software)
+7. [🔄 Instruções para continuidade](#-instruções-para-continuidade)
+
+---
+
+## 🧬 1. Contexto do projeto
 
 O BioTrace é uma plataforma web para organizar exames laboratoriais e acompanhar resultados ao longo do tempo. O primeiro domínio será o de exames de sangue, começando pelo **hemograma completo**. A prioridade inicial é construir um produto funcional para cadastro, importação e armazenamento de exames.
 
@@ -31,7 +57,7 @@ A stack é uma decisão inicial e poderá ser revista conforme a arquitetura evo
 - Funcionalidades futuras não devem ser descritas como implementadas.
 - Privacidade, segurança e autorização de acesso são requisitos de concepção.
 
-## 2. Respostas do questionário
+## 📝 2. Respostas do questionário
 
 As respostas abaixo registram as escolhas fornecidas durante o levantamento.
 
@@ -116,7 +142,7 @@ As respostas abaixo registram as escolhas fornecidas durante o levantamento.
 | 8.4 | Quando serão escritos testes automatizados? | **B — Depois das primeiras funcionalidades.** |
 | 8.5 | Qual é a prioridade principal? | **A — Construir um produto funcional.** |
 
-## 3. Síntese das decisões
+## ✅ 3. Síntese das decisões
 
 1. O BioTrace poderá ser utilizado por qualquer pessoa.
 2. Cada pessoa terá sua própria conta. O acesso de outra pessoa a um perfil dependerá de autorização.
@@ -141,7 +167,7 @@ As respostas abaixo registram as escolhas fornecidas durante o levantamento.
 21. O desenvolvimento começará localmente, com Scrum como referência de organização.
 22. A primeira versão funcional priorizará cadastro, importação e armazenamento de exames.
 
-## 4. Pontos que precisam de esclarecimento
+## ❓ 4. Pontos que precisam de esclarecimento
 
 As questões abaixo ainda não estão suficientemente detalhadas para se tornarem requisitos implementáveis.
 
@@ -186,7 +212,7 @@ As questões abaixo ainda não estão suficientemente detalhadas para se tornare
 
 A resposta 8.1 define cadastro, importação e armazenamento como objetivo da primeira versão. É necessário detalhar se a importação inicial já terá extração automática ou se o usuário cadastrará os resultados manualmente após enviar o documento.
 
-## 5. Alertas de engenharia e recomendações
+## ⚠️ 5. Alertas de engenharia e recomendações
 
 ### 5.1 LGPD desde a concepção
 
@@ -208,7 +234,7 @@ O consentimento para pesquisa deve ser específico, informado e separado da util
 
 O sistema deve preservar a origem do dado extraído e registrar correções. A automação não deve transformar uma leitura incerta em informação confirmada sem uma regra explícita de validação.
 
-## 6. Próximos passos de Engenharia de Software
+## 🚀 6. Próximos passos de Engenharia de Software
 
 Ordem sugerida para continuar o trabalho:
 
@@ -224,7 +250,7 @@ Ordem sugerida para continuar o trabalho:
 
 **Este questionário não é um SRS final.** Ele registra as decisões iniciais e servirá de base para a especificação formal.
 
-## 7. Instruções para continuidade
+## 🔄 7. Instruções para continuidade
 
 Ao retomar o trabalho, considerar este arquivo como fonte de referência das decisões iniciais do BioTrace.
 
