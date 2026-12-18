@@ -1,4 +1,4 @@
-# BioTrace — Diagrama de Etapas do Projeto
+# 🗺️ BioTrace — Diagrama de Etapas do Projeto
 
 > **Tipo:** Roadmap de desenvolvimento  
 > **Status:** planejamento inicial  
@@ -7,7 +7,25 @@
 
 Este roadmap apresenta a visão macro do desenvolvimento do BioTrace. Ele não substitui os requisitos, os diagramas UML ou o backlog: sua função é mostrar as fases, suas dependências e os resultados esperados.
 
-## 1. Visão geral
+## 📑 Índice
+
+1. [👁️ Visão geral](#️-visão-geral)
+2. [🧱 Etapas e entregáveis](#-etapas-e-entregáveis)
+   - [Etapa 0 — Levantamento e especificação](#etapa-0--levantamento-e-especificação)
+   - [Etapa 1 — Modelagem e arquitetura](#etapa-1--modelagem-e-arquitetura)
+   - [Etapa 2 — Fundação técnica](#etapa-2--fundação-técnica)
+   - [Etapa 3 — MVP: contas e gerenciamento de exames](#etapa-3--mvp-contas-e-gerenciamento-de-exames)
+   - [Etapa 4 — Processamento de documentos](#etapa-4--processamento-de-documentos)
+   - [Etapa 5 — Histórico e visualização](#etapa-5--histórico-e-visualização)
+   - [Etapa 6 — Validação e aprimoramento](#etapa-6--validação-e-aprimoramento)
+   - [Etapa 7 — Expansão gradual](#etapa-7--expansão-gradual)
+3. [🔗 Dependências e decisões importantes](#-dependências-e-decisões-importantes)
+4. [🧩 Relação com os demais diagramas](#-relação-com-os-demais-diagramas)
+5. [🧭 Princípios para acompanhar o roadmap](#-princípios-para-acompanhar-o-roadmap)
+
+---
+
+## 👁️ 1. Visão geral
 
 ```mermaid
 flowchart TD
@@ -23,9 +41,9 @@ flowchart TD
     I --> J["Etapa 7<br/>Expansão gradual"]
 ```
 
-## 2. Etapas e entregáveis
+## 🧱 2. Etapas e entregáveis
 
-### Etapa 0 — Levantamento e especificação
+### 📝 Etapa 0 — Levantamento e especificação
 
 **Objetivo:** transformar a ideia do BioTrace em uma definição de produto compreensível, verificável e compartilhada pelos responsáveis.
 
@@ -44,7 +62,7 @@ Entregáveis:
 
 **Critério para avançar:** escopo do primeiro incremento compreendido e requisitos prioritários suficientemente claros para orientar a modelagem.
 
-### Etapa 1 — Modelagem e arquitetura
+### 🏛️ Etapa 1 — Modelagem e arquitetura
 
 **Objetivo:** representar o funcionamento esperado e definir uma arquitetura inicial coerente com os requisitos.
 
@@ -64,7 +82,7 @@ Entregáveis:
 
 **Critério para avançar:** os fluxos principais, os dados tratados e as responsabilidades dos componentes estão compreendidos e revisados.
 
-### Etapa 2 — Fundação técnica
+### ⚙️ Etapa 2 — Fundação técnica
 
 **Objetivo:** preparar a estrutura mínima para desenvolver e executar a aplicação localmente.
 
@@ -85,7 +103,7 @@ Entregáveis:
 
 **Critério para avançar:** ambiente local reproduzível e comunicação básica entre aplicação, API e banco de dados funcionando.
 
-### Etapa 3 — MVP: contas e gerenciamento de exames
+### 🚀 Etapa 3 — MVP: contas e gerenciamento de exames
 
 **Objetivo:** entregar o primeiro núcleo funcional do BioTrace, priorizando o cadastro, a importação e o armazenamento de exames.
 
@@ -109,7 +127,7 @@ Entregáveis:
 
 > **Limite importante:** o questionário definiu cadastro, importação e armazenamento como objetivo da primeira versão, mas ainda não confirmou se a extração automática fará parte desse primeiro incremento. Essa decisão deve ser tomada antes de tratar a extração como requisito do MVP.
 
-### Etapa 4 — Processamento de documentos
+### 📄 Etapa 4 — Processamento de documentos
 
 **Objetivo:** transformar documentos importados em resultados estruturados, com rastreabilidade e possibilidade de conferência.
 
@@ -131,7 +149,7 @@ Entregáveis:
 
 **Critério para avançar:** os resultados processados podem ser conferidos, corrigidos e rastreados até o documento de origem.
 
-### Etapa 5 — Histórico e visualização
+### 📈 Etapa 5 — Histórico e visualização
 
 **Objetivo:** tornar os dados cadastrados úteis para consulta e acompanhamento ao longo do tempo.
 
@@ -152,7 +170,7 @@ Entregáveis:
 
 **Critério para avançar:** o usuário consegue localizar e comparar resultados sem perder o contexto de unidade, data e referência laboratorial.
 
-### Etapa 6 — Validação e aprimoramento
+### 🧪 Etapa 6 — Validação e aprimoramento
 
 **Objetivo:** avaliar a qualidade do produto e corrigir problemas identificados antes de ampliar seu alcance.
 
@@ -172,7 +190,7 @@ Entregáveis:
 
 **Critério para avançar:** os fluxos essenciais apresentam qualidade suficiente para a próxima etapa, com limitações conhecidas e documentadas.
 
-### Etapa 7 — Expansão gradual
+### 🌱 Etapa 7 — Expansão gradual
 
 **Objetivo:** ampliar as capacidades do BioTrace com base em evidências de uso, requisitos validados e capacidade da equipe.
 
@@ -188,7 +206,7 @@ Possibilidades a avaliar:
 
 Essas possibilidades não representam compromissos de implementação imediata. Cada uma deverá passar por avaliação de valor, viabilidade, riscos e requisitos.
 
-## 3. Dependências e decisões importantes
+## 🔗 3. Dependências e decisões importantes
 
 | Decisão ou dependência | Por que importa | Situação |
 |---|---|---|
@@ -201,7 +219,7 @@ Essas possibilidades não representam compromissos de implementação imediata. 
 | Política de retenção e exclusão | Afeta armazenamento, recuperação, backups e privacidade. | A definir |
 | Consentimento para pesquisa | Necessário antes de qualquer uso científico de dados pessoais. | Futuro; exige governança |
 
-## 4. Relação com os demais diagramas
+## 🧩 4. Relação com os demais diagramas
 
 Este roadmap oferece a visão macro. Os demais diagramas detalharão partes específicas:
 
@@ -213,7 +231,7 @@ Este roadmap oferece a visão macro. Os demais diagramas detalharão partes espe
 | Diagrama de classes | Quais entidades e relações estruturam o domínio? |
 | Diagrama de componentes | Como as partes da aplicação são organizadas? |
 
-## 5. Princípios para acompanhar o roadmap
+## 🧭 5. Princípios para acompanhar o roadmap
 
 - **Evolução incremental:** entregar partes utilizáveis e aprender com cada etapa.
 - **Rastreabilidade:** relacionar funcionalidades implementadas aos requisitos correspondentes.
