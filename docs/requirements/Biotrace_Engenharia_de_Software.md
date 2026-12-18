@@ -6,8 +6,8 @@
 
 ## 📑 Índice
 
-1. [🧬 Contexto do projeto](#-contexto-do-projeto)
-2. [📝 Respostas do questionário](#-respostas-do-questionário)
+1. [🧬 Contexto do projeto](#contexto-do-projeto)
+2. [📝 Respostas do questionário](#respostas-do-questionario)
    - [2.1 Usuários e contas](#21-usuários-e-contas)
    - [2.2 Gerenciamento de exames](#22-gerenciamento-de-exames)
    - [2.3 Extração e processamento](#23-extração-e-processamento)
@@ -16,17 +16,17 @@
    - [2.6 Segurança e privacidade](#26-segurança-e-privacidade)
    - [2.7 Notificações e experiência](#27-notificações-e-experiência)
    - [2.8 Desenvolvimento e escopo](#28-desenvolvimento-e-escopo)
-3. [✅ Síntese das decisões](#-síntese-das-decisões)
-4. [❓ Pontos que precisam de esclarecimento](#-pontos-que-precisam-de-esclarecimento)
+3. [✅ Síntese das decisões](#sintese-das-decisoes)
+4. [❓ Pontos que precisam de esclarecimento](#pontos-em-aberto)
    - [4.1 Contas, perfis e compartilhamento](#41-contas-perfis-e-compartilhamento)
    - [4.2 Arquivos e armazenamento](#42-arquivos-e-armazenamento)
    - [4.3 Extração e conferência](#43-extração-e-conferência)
    - [4.4 Resultados e referências](#44-resultados-e-referências)
    - [4.5 Privacidade, pesquisa e segurança](#45-privacidade-pesquisa-e-segurança)
    - [4.6 Escopo da primeira versão](#46-escopo-da-primeira-versão)
-5. [⚠️ Alertas de engenharia e recomendações](#️-alertas-de-engenharia-e-recomendações)
-6. [🚀 Próximos passos de Engenharia de Software](#-próximos-passos-de-engenharia-de-software)
-7. [🔄 Instruções para continuidade](#-instruções-para-continuidade)
+5. [⚠️ Alertas de engenharia e recomendações](#alertas-de-engenharia)
+6. [🚀 Próximos passos de Engenharia de Software](#proximos-passos)
+7. [🔄 Instruções para continuidade](#instrucoes-continuidade)
 
 ---
 
