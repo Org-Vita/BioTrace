@@ -1,10 +1,5 @@
 # 🗺️ BioTrace — Diagrama de Etapas do Projeto
 
-> **Tipo:** Roadmap de desenvolvimento  
-> **Status:** planejamento inicial  
-> **Escopo:** evolução do projeto, da especificação até a expansão da plataforma  
-> **Observação:** as etapas representam uma proposta de organização. A ordem e o escopo poderão ser ajustados conforme as decisões de Murilo e Caio.
-
 Este roadmap apresenta a visão macro do desenvolvimento do BioTrace. Ele não substitui os requisitos, os diagramas UML ou o backlog: sua função é mostrar as fases, suas dependências e os resultados esperados.
 
 ## 📑 Índice
