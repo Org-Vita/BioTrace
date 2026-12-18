@@ -9,19 +9,19 @@ Este roadmap apresenta a visão macro do desenvolvimento do BioTrace. Ele não s
 
 ## 📑 Índice
 
-1. [👁️ Visão geral](#visao-geral)
-2. [🧱 Etapas e entregáveis](#etapas-e-entregaveis)
-   - [Etapa 0 — Levantamento e especificação](#etapa-0--levantamento-e-especificação)
-   - [Etapa 1 — Modelagem e arquitetura](#etapa-1--modelagem-e-arquitetura)
-   - [Etapa 2 — Fundação técnica](#etapa-2--fundação-técnica)
-   - [Etapa 3 — MVP: contas e gerenciamento de exames](#etapa-3--mvp-contas-e-gerenciamento-de-exames)
-   - [Etapa 4 — Processamento de documentos](#etapa-4--processamento-de-documentos)
-   - [Etapa 5 — Histórico e visualização](#etapa-5--histórico-e-visualização)
-   - [Etapa 6 — Validação e aprimoramento](#etapa-6--validação-e-aprimoramento)
-   - [Etapa 7 — Expansão gradual](#etapa-7--expansão-gradual)
-3. [🔗 Dependências e decisões importantes](#dependencias-e-decisoes)
-4. [🧩 Relação com os demais diagramas](#relacao-com-diagramas)
-5. [🧭 Princípios para acompanhar o roadmap](#principios-roadmap)
+[👁️ Visão geral](#visao-geral) ·
+[🧱 Etapas e entregáveis](#etapas-e-entregaveis) ·
+[📝 Etapa 0](#etapa-0--levantamento-e-especificação) ·
+[🏛️ Etapa 1](#etapa-1--modelagem-e-arquitetura) ·
+[⚙️ Etapa 2](#etapa-2--fundação-técnica) ·
+[🚀 Etapa 3](#etapa-3--mvp-contas-e-gerenciamento-de-exames) ·
+[📄 Etapa 4](#etapa-4--processamento-de-documentos) ·
+[📈 Etapa 5](#etapa-5--histórico-e-visualização) ·
+[🧪 Etapa 6](#etapa-6--validação-e-aprimoramento) ·
+[🌱 Etapa 7](#etapa-7--expansão-gradual) ·
+[🔗 Dependências](#dependencias-e-decisoes) ·
+[🧩 Outros diagramas](#relacao-com-diagramas) ·
+[🧭 Princípios](#principios-roadmap)
 
 ---
 
