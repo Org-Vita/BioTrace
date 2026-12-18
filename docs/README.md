@@ -1,10 +1,21 @@
-# Documentação do BioTrace
+# 📚 Documentação do BioTrace
 
 Esta pasta reúne a documentação técnica e de planejamento do BioTrace. Seu objetivo é centralizar informações que ajudam a compreender o projeto, registrar decisões de Engenharia de Software e orientar seu desenvolvimento.
 
 Os documentos daqui complementam o código-fonte: descrevem o contexto do sistema, os requisitos levantados, o planejamento e os modelos que serão elaborados ao longo do projeto.
 
-## Organização
+## 📑 Índice
+
+1. [🗂️ Estrutura do diretório](#-estrutura-do-diretório)
+2. [📄 Arquivos e diretórios](#-arquivos-e-diretórios)
+   - [🧬 Visão geral do projeto](#-project_overviewmd)
+   - [📊 Diagramas](#-diagrams)
+   - [📋 Requisitos](#-requirements)
+3. [🛠️ Orientações de manutenção](#️-orientações-de-manutenção)
+
+---
+
+## 🗂️ Estrutura do diretório
 
 ```text
 docs/
@@ -16,13 +27,13 @@ docs/
     └── Biotrace_Engenharia_de_Software.md
 ```
 
-## Arquivos e diretórios
+## 📄 Arquivos e diretórios
 
-### `PROJECT_OVERVIEW.md`
+### 🧬 `PROJECT_OVERVIEW.md`
 
 Apresenta uma visão geral do BioTrace, reunindo informações sobre a proposta, os objetivos, o escopo, as funcionalidades planejadas e outros aspectos importantes para compreender o produto.
 
-### `diagrams/`
+### 📊 `diagrams/`
 
 Diretório destinado aos diagramas e modelos visuais utilizados para representar o projeto e seus processos.
 
@@ -30,19 +41,20 @@ Diretório destinado aos diagramas e modelos visuais utilizados para representar
 
 Novos diagramas de Engenharia de Software poderão ser adicionados aqui, como casos de uso, atividades, sequência, classes e componentes.
 
-### `requirements/`
+### 📋 `requirements/`
 
 Diretório destinado aos documentos de levantamento, análise e especificação dos requisitos do BioTrace.
 
 - **`Biotrace_Engenharia_de_Software.md`** — registra as respostas do questionário inicial, as decisões já estabelecidas, os pontos que ainda precisam ser esclarecidos e as recomendações de Engenharia de Software. É a base para a elaboração da especificação formal de requisitos (SRS), mas ainda não representa um SRS final.
 
-## Orientações de manutenção
+## 🛠️ Orientações de manutenção
 
 - Mantenha os documentos organizados conforme seu assunto e finalidade.
 - Ao registrar uma decisão, diferencie o que foi confirmado, o que é uma hipótese e o que ainda está em aberto.
 - Atualize a documentação quando decisões relevantes do projeto forem alteradas.
 - Não descreva funcionalidades planejadas como se já estivessem implementadas.
 - Prefira nomes de arquivos claros e consistentes.
+- Utilize títulos objetivos, emojis funcionais e índices com links internos para facilitar a navegação.
 - Quando um documento crescer ou tratar de um assunto próprio, avalie se ele deve ser separado em um arquivo específico.
 
 A documentação é construída e revisada em conjunto pelos colaboradores do BioTrace e deve acompanhar a evolução real do projeto.
