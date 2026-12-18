@@ -25,6 +25,8 @@ Este roadmap apresenta a visão macro do desenvolvimento do BioTrace. Ele não s
 
 ---
 
+<a id="visao-geral"></a>
+
 ## 👁️ 1. Visão geral
 
 ```mermaid
@@ -40,6 +42,8 @@ flowchart TD
     H --> I["Etapa 6<br/>Validação e aprimoramento"]
     I --> J["Etapa 7<br/>Expansão gradual"]
 ```
+
+<a id="etapas-e-entregaveis"></a>
 
 ## 🧱 2. Etapas e entregáveis
 
@@ -206,6 +210,8 @@ Possibilidades a avaliar:
 
 Essas possibilidades não representam compromissos de implementação imediata. Cada uma deverá passar por avaliação de valor, viabilidade, riscos e requisitos.
 
+<a id="dependencias-e-decisoes"></a>
+
 ## 🔗 3. Dependências e decisões importantes
 
 | Decisão ou dependência | Por que importa | Situação |
@@ -219,6 +225,8 @@ Essas possibilidades não representam compromissos de implementação imediata. 
 | Política de retenção e exclusão | Afeta armazenamento, recuperação, backups e privacidade. | A definir |
 | Consentimento para pesquisa | Necessário antes de qualquer uso científico de dados pessoais. | Futuro; exige governança |
 
+<a id="relacao-com-diagramas"></a>
+
 ## 🧩 4. Relação com os demais diagramas
 
 Este roadmap oferece a visão macro. Os demais diagramas detalharão partes específicas:
@@ -230,6 +238,8 @@ Este roadmap oferece a visão macro. Os demais diagramas detalharão partes espe
 | Diagrama de sequência | Como os componentes colaboram durante uma interação? |
 | Diagrama de classes | Quais entidades e relações estruturam o domínio? |
 | Diagrama de componentes | Como as partes da aplicação são organizadas? |
+
+<a id="principios-roadmap"></a>
 
 ## 🧭 5. Princípios para acompanhar o roadmap
 
