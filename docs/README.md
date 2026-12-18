@@ -6,12 +6,12 @@ Os documentos daqui complementam o código-fonte: descrevem o contexto do sistem
 
 ## 📑 Índice
 
-1. [🗂️ Estrutura do diretório](#-estrutura-do-diretório)
-2. [📄 Arquivos e diretórios](#-arquivos-e-diretórios)
-   - [🧬 Visão geral do projeto](#-project_overviewmd)
-   - [📊 Diagramas](#-diagrams)
-   - [📋 Requisitos](#-requirements)
-3. [🛠️ Orientações de manutenção](#️-orientações-de-manutenção)
+1. [🗂️ Estrutura do diretório](#estrutura-do-diretorio)
+2. [📄 Arquivos e diretórios](#arquivos-e-diretorios)
+   - [🧬 Visão geral do projeto](#project-overview)
+   - [📊 Diagramas](#diagrams)
+   - [📋 Requisitos](#requirements)
+3. [🛠️ Orientações de manutenção](#orientacoes-de-manutencao)
 
 ---
 
