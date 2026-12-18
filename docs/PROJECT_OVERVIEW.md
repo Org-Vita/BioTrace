@@ -30,15 +30,20 @@ Visão, inovação, tecnologia e avanço.
 
 ## 📑 Índice
 
-| | Seção | | Seção |
-|---|---|---|---|
-| 1 | [🧭 Apresentação](#1-apresentação) | 8 | [🧩 Funcionalidades previstas](#8-funcionalidades-previstas) |
-| 2 | [🔎 O problema](#2-o-problema) | 9 | [👤 Perfis e compartilhamento](#9-perfis-e-compartilhamento) |
-| 3 | [🎯 Propósito](#3-propósito) | 10 | [🔐 Privacidade e segurança](#10-privacidade-e-segurança) |
-| 4 | [🔭 Visão](#4-visão) | 11 | [🚀 Possibilidades de evolução](#11-possibilidades-de-evolução) |
-| 5 | [📌 Objetivos](#5-objetivos) | 12 | [🤝 Organização e colaboração](#12-organização-e-colaboração) |
-| 6 | [🩸 Escopo inicial](#6-escopo-inicial) | 13 | [📍 Estado atual](#13-estado-atual) |
-| 7 | [🔄 Funcionamento proposto](#7-funcionamento-proposto) | 14 | [📝 Considerações finais](#14-considerações-finais) |
+[🧭 Apresentação](#1-apresentação) ·
+[🔎 O problema](#2-o-problema) ·
+[🎯 Propósito](#3-propósito) ·
+[🔭 Visão](#4-visão) ·
+[📌 Objetivos](#5-objetivos) ·
+[🩸 Escopo inicial](#6-escopo-inicial) ·
+[🔄 Funcionamento](#7-funcionamento-proposto) ·
+[🧩 Funcionalidades](#8-funcionalidades-previstas) ·
+[👤 Perfis](#9-perfis-e-compartilhamento) ·
+[🔐 Privacidade](#10-privacidade-e-segurança) ·
+[🚀 Evolução](#11-possibilidades-de-evolução) ·
+[🤝 Organização](#12-organização-e-colaboração) ·
+[📍 Estado atual](#13-estado-atual) ·
+[📝 Considerações finais](#14-considerações-finais)
 
 ---
 
