@@ -30,6 +30,8 @@
 
 ---
 
+<a id="contexto-do-projeto"></a>
+
 ## 🧬 1. Contexto do projeto
 
 O BioTrace é uma plataforma web para organizar exames laboratoriais e acompanhar resultados ao longo do tempo. O primeiro domínio será o de exames de sangue, começando pelo **hemograma completo**. A prioridade inicial é construir um produto funcional para cadastro, importação e armazenamento de exames.
@@ -56,6 +58,8 @@ A stack é uma decisão inicial e poderá ser revista conforme a arquitetura evo
 - O sistema não deverá apresentar alertas ou resultados como diagnósticos médicos.
 - Funcionalidades futuras não devem ser descritas como implementadas.
 - Privacidade, segurança e autorização de acesso são requisitos de concepção.
+
+<a id="respostas-do-questionario"></a>
 
 ## 📝 2. Respostas do questionário
 
@@ -142,6 +146,8 @@ As respostas abaixo registram as escolhas fornecidas durante o levantamento.
 | 8.4 | Quando serão escritos testes automatizados? | **B — Depois das primeiras funcionalidades.** |
 | 8.5 | Qual é a prioridade principal? | **A — Construir um produto funcional.** |
 
+<a id="sintese-das-decisoes"></a>
+
 ## ✅ 3. Síntese das decisões
 
 1. O BioTrace poderá ser utilizado por qualquer pessoa.
@@ -166,6 +172,8 @@ As respostas abaixo registram as escolhas fornecidas durante o levantamento.
 20. Notificações poderão lembrar o usuário de novos exames e avisar sobre resultados, mas serão opcionais.
 21. O desenvolvimento começará localmente, com Scrum como referência de organização.
 22. A primeira versão funcional priorizará cadastro, importação e armazenamento de exames.
+
+<a id="pontos-em-aberto"></a>
 
 ## ❓ 4. Pontos que precisam de esclarecimento
 
@@ -212,6 +220,8 @@ As questões abaixo ainda não estão suficientemente detalhadas para se tornare
 
 A resposta 8.1 define cadastro, importação e armazenamento como objetivo da primeira versão. É necessário detalhar se a importação inicial já terá extração automática ou se o usuário cadastrará os resultados manualmente após enviar o documento.
 
+<a id="alertas-de-engenharia"></a>
+
 ## ⚠️ 5. Alertas de engenharia e recomendações
 
 ### 5.1 LGPD desde a concepção
@@ -234,6 +244,8 @@ O consentimento para pesquisa deve ser específico, informado e separado da util
 
 O sistema deve preservar a origem do dado extraído e registrar correções. A automação não deve transformar uma leitura incerta em informação confirmada sem uma regra explícita de validação.
 
+<a id="proximos-passos"></a>
+
 ## 🚀 6. Próximos passos de Engenharia de Software
 
 Ordem sugerida para continuar o trabalho:
@@ -249,6 +261,8 @@ Ordem sugerida para continuar o trabalho:
 9. **Backlog:** decompor o primeiro marco em tarefas pequenas e verificáveis.
 
 **Este questionário não é um SRS final.** Ele registra as decisões iniciais e servirá de base para a especificação formal.
+
+<a id="instrucoes-continuidade"></a>
 
 ## 🔄 7. Instruções para continuidade
 
